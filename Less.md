@@ -1,5 +1,3 @@
-## Less
-
 This task compiles less files into CSS (not minified), creates a sourcemap and applies prefixes. For the sake of performance, minification has been outsourced to the stage task.
 
 ### Options
