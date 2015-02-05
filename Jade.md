@@ -1,0 +1,28 @@
+Convert Jade files to HTML. 
+
+### Options
+```javascript
+var assets = '../Assets';
+var options = {
+
+  // ...
+
+  jade: {
+    src: 'jade/**/*.jade',
+    views: 'jade/views/**/*.jade',
+    dest: '../Styleguide',
+    minify: false
+  }
+
+  // ...
+
+};
+module.exports = options;
+```
+
+Property | Type | Attachments | Description
+:--------|:-----|:------------|:-----------
+**src** | string | _required, relative to gulpfile.js_ | Tells the watcher where your jade files are stored.
+**views** | string | _required, relative to gulpfile.js | There are the jade files you want to convert to HTML. Do not store partials or layout files in this directory.
+**dest** | string | _required, relative to gulpfile.js_ | Where gulp will save the HTML files.
+**minify** | boolean | _optional_ | Whether or not to minify the HTML files. Your backender may be happy if you choose not to.
