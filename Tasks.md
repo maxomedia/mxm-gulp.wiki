@@ -1,2 +1,0 @@
-- [Less](https://github.com/maxomedia/mxm-gulp/wiki/Less)
-- [Jade](https://github.com/maxomedia/mxm-gulp/wiki/Jade)
