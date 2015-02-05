@@ -29,11 +29,11 @@ var options = {
 };
 module.exports = options;
 ```
-Property | Attachments | Description
-:--------|:------------|:-----------
-**src** | _required, relative to gulpfile.js_ | Tells the watcher where your less files are stored. If you do not specify a main file, this path will also serve as compilation source.
-**main** | _optional, relative to gulpfile.js_ | When specified, will serve as compilation source, make sure you @import all your less files.
-**dest** | _required, relative to gulpfile.js_ | Where gulp will save the CSS file and the sourcemap file.
-**suffix** | _optional_ | Used by the task **stage** to suffix the minified CSS file. If you do not specify this option, the unminified CSS will be overwritten and minified.
-**autoprefix** | _optional_ | This array is used by the [less-plugin-autoprefix](https://github.com/less/less-plugin-autoprefix) to define which prefixes to apply. Please visit [this list](https://github.com/ai/browserslist) to see available options.
-**sourceMapRoot** | _required, relative to webroot_ | Where the sourcemap will be available for the browser.
+Property | Type | Attachments | Description
+:--------|:-----|:------------|:-----------
+**src** | string | _required, relative to gulpfile.js_ | Tells the watcher where your less files are stored. If you do not specify a main file, this path will also serve as compilation source.
+**main** | string | _optional, relative to gulpfile.js_ | When specified, will serve as compilation source, make sure you @import all your less files.
+**dest** | string | _required, relative to gulpfile.js_ | Where gulp will save the CSS file and the sourcemap file.
+**suffix** | string | _optional_ | Used by the task **stage** to suffix the minified CSS file. If you do not specify this option, the unminified CSS will be overwritten and minified.
+**autoprefix** | array | _optional_ | This array is used by the [less-plugin-autoprefix](https://github.com/less/less-plugin-autoprefix) to define which prefixes to apply. Please visit [this list](https://github.com/ai/browserslist) to see available options.
+**sourceMapRoot** | string | _required, relative to webroot_ | Where the sourcemap will be available for the browser.
