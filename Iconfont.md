@@ -45,8 +45,8 @@ var options = {
     name: 'fonticons',
     class: 'gfx',
     template: 'gulp/utils/iconfont-template.less',
-    lessDest: 'less/modules/scaffolding/',
-    rootPath: '/tcseti2015/media/Assets/fonts/'
+    lessDest: 'less/',
+    rootPath: '/Assets/fonts/'
   }
 
   // ...
